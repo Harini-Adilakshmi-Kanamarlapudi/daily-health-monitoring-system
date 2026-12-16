@@ -1,0 +1,7 @@
+
+__pycache__/
+*.pyc
+health.db
+.venv/
+venv/
+.env
